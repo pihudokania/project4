@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guess the number</title>
+</head> 
+<body style="background-color: rgb(167, 110, 110);">
+    <div id="wrapper">
+<h1 style="text-align: center; background-color: beige;color:black">NUMBER GUESSING GAME</h1>
+<h3 style="color: azure;background-color: rgb(237, 44, 23);display:inline-block;padding:10px;margin-bottom: 0px;">TRY AND GUESS a random number between 1 and 100.</h3>
+<p style="color: rgb(229, 238, 246); background-color: darkmagenta; display: inline-block;padding:10px;">YOU have 10 attempts to guess the number</p>
+
+<br>
+<form class ="form">
+    <label for="guessField" id="guess"  style="font-size: 40px; color:whitesmoke;" >GUESS a NUMBER</label>
+    <input type="number" id="guessField" class="guessField">
+    <input type="submit" id ="subt" value="submit a guess" class="guessSubmit">
+
+    </form>
+    <div class="result">
+        <p style="color:azure">Previous Guesses: <span class="guesses"></span></p>
+        <p style="color:azure">Guesses Remaining: <span class="lastres"></span></p>
+
+        <p class="LowOrHi"></p>
+    </div>
+</div>
+
+
+<script src ="guess.js"></script>
+</body>
+</html>
